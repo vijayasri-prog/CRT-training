@@ -1,0 +1,37 @@
+#problem statement
+#simulate the ATM system
+# enter the pin 
+# check the balance
+# if the balance is suffienct 
+
+
+'''
+balance = 5000
+pin = input(input("Enter the pin")
+amount = input()
+if balance > amount:
+    balance = balance - amount
+    
+else:
+    insufficient funds
+else:
+    print(invalid pin)   
+'''
+
+balance = 5000
+pin = int(input("Enter the pin")) 
+#checking the pin
+if pin == 6922:
+   amount = int(input())
+#check the amount availability
+   if amount <= balance:
+# deduct the amount from balance 
+     balance = balance - amount
+   #display the updated amount
+     print("withdrawl is successful")
+     print("remaining balance :",balance)
+   else:
+     print("less amount")
+else:
+     print("invalid pin")
+   

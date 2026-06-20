@@ -1,0 +1,11 @@
+# problem 1 give a list of integers and a value k, rotate the list to the right by k positions
+# solution:
+n = int(input("Enter the elements"))
+l = list(map(int,input("enter the value").split()))
+k = 2 
+rotated = l[-k:]+l[:-k]
+k = k%n
+print(rotated)
+
+
+# problem 2

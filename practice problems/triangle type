@@ -1,0 +1,19 @@
+#problem statement
+
+#take 3 sides from user and check
+#whether triangle is 
+# 1.Isosceles 
+#2 equilateral
+# 3 scalene 
+
+a = int(input("Enter the first side"))
+b = int(input("Enter the second side"))
+c = int(input("Enter the third side"))
+# check the triangles
+
+if a==b and b==c:()
+   print("equilateral")
+elif a==b or b==c or a==c:
+    print("isosceles")
+else:
+    print("scalene")
